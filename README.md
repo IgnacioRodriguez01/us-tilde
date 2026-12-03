@@ -7,7 +7,7 @@ Me compré un teclado ANSI-US. Toda la vida usé el Latinoamericano o el Españo
 Al pasarme al US me dí cuenta de que los símbolos para programar están muy bien distribuidos, pero me mata al escribir en mi lenguaje natural, faltandome la ñ y las tildes.
 
 Existe el US-INTL (Windows), pero tiene muchas teclas muertas. Para escribir apóstrofes salen dobles (Un toque de ' -> ''), entre otros.
-@riesinger publicó https://github.com/riesinger/us-intl-altgr-dead-keys que simula la distribución de Linux, pero no era suficiente, está orientado al alemán el cual no usa muchas tildes y le basta con usar AltGr, pero en mi caso, estoy acostumbrado a tocar la tecla ´ y luego la letra a colocar con tilde, por lo cual no es cómodo, siendo que a veces cambio entre teclados en español y haría que pierda la costumbre.
+[@riesinger](https://github.com/riesinger) publicó [us-intl-altgr-dead-keys](https://github.com/riesinger/us-intl-altgr-dead-keys) que simula la distribución de Linux, pero no era suficiente, está orientado al alemán el cual no usa muchas tildes y le basta con usar AltGr, pero en mi caso, estoy acostumbrado a tocar la tecla ´ y luego la letra a colocar con tilde, por lo cual no es cómodo, siendo que a veces cambio entre teclados en español y haría que pierda la costumbre.
 
 Así surgió este repo. Explicando este layout:
 Está basado en el US-INTL. Tiene varios símbolos no utilizados en español por eso mismo, pero se busca asimilar la experiencia de un teclado español. Se agregan algunos símbolos como —, –, ª, º, de utilidad general.
